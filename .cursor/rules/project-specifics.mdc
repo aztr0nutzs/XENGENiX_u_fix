@@ -1,0 +1,35 @@
+1. Project-Specific Rules
+
+UI Consistency: Ensure that all UI components, including buttons, meters, and screens, align with the images provided. This includes using the exact images for backgrounds (xen_lobby.png, xen_knxt4.png, xen_wheel.png, etc.) and ensuring all UI elements are placed correctly (e.g., buttons like lobby-start-sequencer at the right coordinates).
+
+Game Logic Validation: The game logic (mutations, sequencing, etc.) must be fully integrated with the UI. Changes to the Stability, Contamination, and Alarm meters must directly result from player actions and reflect accurately on the UI in real time.
+
+Server Integration: For multiplayer or stored game states, Supabase should be used to save player progress, store game outcomes, and manage data like player stats or unlocked game modes.
+
+Game Flow: The game must flow seamlessly from the lobby to the selected game mode, and the UI should clearly show which mode the player is in (Sequencer, KNXT-4, Slot). There should be smooth transitions between game screens.
+
+2. Guidelines for UI Interactions
+
+Interactive Feedback: Every action (button press, sequence decision, slot spin) must result in immediate visual feedback on the Stability, Contamination, and Alarm meters.
+
+Buttons and Navigation: Buttons should be visually consistent across all screens, and players should be able to navigate intuitively from one game mode to another. For instance, the lobby screen’s buttons should clearly guide the player to the Sequencer, KNXT-4, or Slot game modes.
+
+Error Handling: If a player makes an invalid action (e.g., trying to play a mode without fulfilling certain requirements), display an error message or prevent the action from being executed.
+
+3. Security and Integrity
+
+Meter Integrity: The Contamination, Stability, and Alarm meters should only be modified by legitimate game actions. Ensure that server-side validation prevents any unintended meter manipulation (e.g., by cheating or exploiting bugs).
+
+RNG and Mutation Effects: Random number generators (RNG) used for mutations or slot spins should be fair and transparent. Players should not be able to influence the RNG outside of game mechanics.
+
+Supabase Integration: If applicable, use Supabase for user data management, ensuring that player progress (e.g., scores, level completion) is stored securely and can be retrieved across sessions.
+
+4. Game Testing and Stability
+
+Smoke Testing: All game modes must undergo smoke testing to ensure that the game logic is functioning as expected. Testing should focus on verifying the interaction of all game components (buttons, sequences, mutations) and the updates to the meters.
+
+User Interface Testing: Ensure that all screens are correctly aligned with the provided images, with buttons placed at the correct coordinates and with accurate sizing.
+
+Performance Optimization: The game should run efficiently on mobile devices. Optimize performance to avoid lag or crashes, especially during animations or transitions.---
+alwaysApply: true
+---

@@ -1,0 +1,22 @@
+# Tasks
+
+- [x] Replace lobby and boards with image-plate renderers using reference PNGs.
+- [x] Map hitboxes to reference pixel coordinates for lobby buttons and KNXT-4 grid.
+- [x] Disable WebView cache and clear cache/history on start.
+- [x] Add dev-only hitbox debug toggle via `?debugLayout=1`.
+- [x] Implement shared run state with stability/contamination/alarm rules.
+- [x] Implement Sequencer wheel outcomes, actions, and cycle flow.
+- [x] Implement KNXT-4 rules engine with win/draw outcomes.
+- [x] Implement slot reels, paylines, scatter, and bonus triggers.
+- [x] Persist run/slot/knxt state in localStorage.
+- [x] Extend smoke tests for navigation + action coverage.
+- [x] Add GSAP-driven sequencer wheel animation with spin locking and result resolution.
+- [x] Replace image-only hitboxes with real overlay buttons for lobby + modes.
+- [x] Implement store purchase flow with credits, ownership, and run-state effects.
+- [x] Implement settings panel with toggles, difficulty, and persistence.
+- [x] Harden WebView settings + logging (no file access, mixed content off, state restore).
+- [x] Add debug overlay with hitbox outlines, labels, pointer tracking, and click logs.
+- [x] Add DOM hitbox auditing for min target size and off-screen warnings.
+- [x] Add sequencer result overlay with Continue/Lobby actions.
+- [ ] Verify visual match and hitbox alignment on device.
+- [ ] Provide slot image asset `xen_slot.png` (missing in repo).

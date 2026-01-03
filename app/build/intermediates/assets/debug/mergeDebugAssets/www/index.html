@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  />
+  <meta name="theme-color" content="#000000" />
+  <title>XENO-GENICS // XG-OS</title>
+
+  <script src="./vendor/tailwindcss.min.js"></script>
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <script src="./vendor/react.production.min.js"></script>
+  <script src="./vendor/react-dom.production.min.js"></script>
+
+  <script src="./vendor/gsap.min.js"></script>
+
+  <script src="./vendor/supabase.min.js"></script>
+
+  <!-- Supabase local config (gitignored) -->
+  <script src="./supabase.config.js"></script>
+
+  <script src="./vendor/babel.min.js"></script>
+</head>
+
+<body>
+  <!-- single body tag only. (No “Double Body” bug.) -->
+  <div id="root"></div>
+
+  <!-- Your game logic -->
+  <script type="text/babel" src="./script.js"></script>
+  <script src="./smoke.test.js"></script>
+</body>
+</html>
